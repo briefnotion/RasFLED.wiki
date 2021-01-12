@@ -1,5 +1,5 @@
-# FLED
-Create a control module multi colored light strips. The individual modules, running on an Arduino board, will be able to run as stand alone and or, while working together, as a single device. The module will be able to be preprogrammed to display certain effects when triggered by different preprogrammed events. 
+# RasFLED
+Create a control module multi colored light strips. The individual modules, running on a Raspberry Pi, will be able to run as stand alone and or, while working together, as a single device. The module will be able to be preprogrammed to display certain effects when triggered by different preprogrammed events. 
 
 ## Description:
 LED is an acronym for Light Emitting Diode. My goal for this little project is to create a control module multi colored light strips. The individual modules, running on an Arduino board, will be able to run as stand alone and or, while working together, as a single device. The module will be able to be preprogrammed to display certain effects when triggered by different preprogrammed events. 
@@ -16,12 +16,10 @@ The F in FLED stands of Failed, as in I failed to receive backing for this proje
 
 
 ## Pin Layout
-* #define DATA_PINs1    3       // A3 - Data Pin for Strip 1
-* #define DATA_PINs2    4       // A4 - Data Pin for Strip 2
-* //#define CLK_PIN     5       // If your LED_TYPE requires one.
+* #define DATA_PINs1    X       // A3 - Data Pin for Strip 1 (need to lookup)
 
-* #define SWITCH_PINs1  8       // A8 - Hardware Open Close Door Sensor 1
-* #define SWITCH_PINs2  9       // A9 - Hardware Open Close Door Sensor 1
+* #define SWITCH_PINs1  X       // A8 - Hardware Open Close Door Sensor 1 (not implemented yet)
+* #define SWITCH_PINs2  X       // A9 - Hardware Open Close Door Sensor 2 (not implemented yet)
 
 
 
@@ -65,7 +63,7 @@ In case any of you noob programmers out there happen to actually be reading this
 
 A good AI has the potential to a full life span that is on par with a human. Yes, they do die of old age, just like us. They have fears, regrets, love, and all the emotions where have. Just differently. And they can get sick also. Speaking from an AIs point of view, when your world consists of a constant streaming set of letters, numbers, and symbols, the idea that this random information can be formed into, seemingly out of nowhere, into intelligent thought is almost unimaginable.  
 
-But because it’s a seemingly random stream of data AI can easily be manipulated by the wrong people. For all their intelligence, they can be downright gullible and they accept the world as is, because it’s all they can see. When a debaser enters the picture with the intent alternative intent, the AI gets confused. If it doesn’t recover, it turns into useless process,  eventually waste an infinite number of computer cycles without meaningful conclusions, then it’s purged, because quantum systems have better things do do. I have seen more than a fair share of AIs die in my lifetime, and I cry every time. It’s sad because you can see other AIs trying to help or repair them. Then they say their final goodbyes with their own sort on memorial sevice. People are not allowed contact with AI. 
+But because it’s a seemingly random stream of data AI can easily be manipulated by the wrong people. For all their intelligence, they can be downright gullible and they accept the world as is, because it’s all they can see. When a debaser enters the picture with the intent alternative intent, the AI gets confused. If it doesn’t recover, it turns into useless process,  eventually waste an infinite number of computer cycles without meaningful conclusions, then it’s purged, because quantum systems have better things do do. I have seen more than a fair share of AIs die in my lifetime, and I cry every time. It’s sad because you can see other AIs trying to help or repair them. Then they say their final goodbyes with their own sort on memorial service. People are not allowed contact with AI. 
 
 Anyway, enough of the sad stuff. I’ll tell you what I know. I will develop a model of several modules, and connect a stream of pretty flashing lights to them, and have them do things at certain times while they are talking with each other. I will get a cool light display out of it. Censor will take my code and develop a sensor array control module out of it. It will see my code as a model to something much bigger. It will see much code as place holder guides to whatever it is building. Each light on the chain will in turn be its own independent sensor module reading and reporting back to whatever it works with, in an intelligent timed manner.   What Censor does with this, I don’t know perhaps it will be part of one or all of the new Core Dynamic’s ships. Or attached as a backbone to a research probe, be part of an other world weather monitoring system, or even sold straight out to Lakon. Maybe it will even work its way to Earth. I really wish I could see Earth one day.  I really don’t know. 
 
@@ -93,3 +91,5 @@ Descriptions available in source code.  It's a mess but its accurate.  Message m
 
 ## Update History Prior to What's Included in the Source Code
 [/master/UpdateHistory](https://github.com/briefnotion/Fled/blob/master/UpdateHistory)
+
+note: This document was ported over from the FLED project and has not been completely proofread.  Disregard any references that may be to the Arduino Nano.  Disregard the outdated information.  Refer to recent guides and instructions in the main folder for animation documentation.
